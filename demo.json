@@ -1,0 +1,51 @@
+{
+  "books": [
+    {
+      "book_id": 1,
+      "title": "Captain`s Daughter",
+      "author": "Pushkin A.S.",
+      "price": 558.99,
+      "genre": "Fiction"
+    },
+    {
+      "book_id": 2,
+      "title": "Rich dad, Poor dad",
+      "author": "Dude",
+      "price": 1299.0,
+      "genre": "Fantastic"
+    }
+  ],
+  "users": [
+    {
+      "user_id": 1,
+      "username": "OllTauu",
+      "email": "vanya.pru@mail.ru",
+      "balance": 99941.01,
+      "purchased_books": [
+        1
+      ]
+    }
+  ],
+  "purchases": [
+    {
+      "purchase_id": 1,
+      "user_id": 1,
+      "items": [
+        {
+          "book_id": 1,
+          "quantity": 1
+        }
+      ],
+      "total_amount": 558.99
+    }
+  ],
+  "reviews": [
+    {
+      "review_id": 1,
+      "user_id": 1,
+      "book_id": 1,
+      "rating": 5,
+      "comment": "Настоящая классика! Пушкину респект"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "books": [
+    {
+      "book_id": 24,
+      "title": "Сказка о бабкиной пляске",
+      "author": "Русская народная",
+      "price": 584.99,
+      "genre": "Фольклор"
+    },
+    {
+      "book_id": 42,
+      "title": "Сборник сочинений Стивена Кинга",
+      "author": "Стивен Кинг",
+      "price": 1199.99,
+      "genre": "Ужасы"
+    }
+  ],
+  "users": [
+    {
+      "user_id": 12,
+      "username": "Анатолий",
+      "email": "anatoli.ne.tolik@mail.ru",
+      "balance": 415.01,
+      "purchased_books": [
+        42,
+        24
+      ]
+    }
+  ],
+  "purchases": [
+    {
+      "purchase_id": 1,
+      "user_id": 12,
+      "items": [
+        {
+          "book_id": 42,
+          "quantity": 1
+        }
+      ],
+      "total_amount": 1199.99
+    },
+    {
+      "purchase_id": 2,
+      "user_id": 12,
+      "items": [
+        {
+          "book_id": 24,
+          "quantity": 1
+        }
+      ],
+      "total_amount": 584.99
+    }
+  ],
+  "reviews": [
+    {
+      "review_id": 1,
+      "user_id": 12,
+      "book_id": 24,
+      "rating": 4,
+      "comment": "Класс! Обожаю народное творчество, но мне показалась через чур детской("
+    },
+    {
+      "review_id": 2,
+      "user_id": 12,
+      "book_id": 42,
+      "rating": 1,
+      "comment": "Как бы сказать помягче... Ожидал большего, вообще не страшно"
+    }
+  ]
+}
